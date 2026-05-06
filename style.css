@@ -1,0 +1,61 @@
+
+      body {
+        height: 570px;
+        width: 1345px;
+        border: solid black 2px;
+      }
+
+      header {
+        background-color: red;
+        height: 60px;
+        width: 1300px;
+        margin: 20px;
+        border: solid black 2px;
+      }
+      nav {
+        background-color: rgb(14, 201, 201);
+        height: 60px;
+        width: 1300px;
+        margin: 20px;
+        border: solid black 2px;
+      }
+      main {
+        height: 270px;
+        width: 1300px;
+        margin: 20px;
+        display: flex;
+      }
+
+      #section-1 {
+        background-color: #ffb347;
+        height: 120px;
+        width: 800px;
+        margin-bottom: 20px;
+        border: solid black 2px;
+      }
+      #section-2 {
+        background-color: #ff8c00;
+        height: 120px;
+        width: 800px;
+
+        border: solid black 2px;
+      }
+
+      #artical-2 {
+        width: 1000px;
+      }
+      #section-3 {
+        background-color: #ff69b4;
+        height: 265px;
+        width: 475px;
+        margin-left: 20px;
+        border: solid black 2px;
+      }
+      footer {
+        background-color: gray;
+        height: 60px;
+        width: 1300px;
+        margin: 20px;
+        border: solid black 2px;
+      }
+    
